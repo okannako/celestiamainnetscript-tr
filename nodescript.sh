@@ -17,7 +17,7 @@ sleep 5
 
 CHAIN_ID="celestia"
 APP_VERSION="v11.0.0"
-NODE_VERSION="v0.36.0"
+NODE_VERSION="v0.36.2"
 GO_VERSION="1.26.10"
 CORE_IP="rpc.celestia.pops.one"
 CORE_PORT="9090"
